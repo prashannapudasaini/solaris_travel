@@ -1,0 +1,42 @@
+:root {
+  /* Sampled from solaris_logo.png (hex + RGB channels for Tailwind opacity utilities) */
+  --color-sun-gold: #FAB91C;
+  --rgb-sun-gold: 250 185 28;
+  --color-sun-gold-hover: #E5A40E;
+  --rgb-sun-gold-hover: 229 164 14;
+  --color-sun-gold-tint: #FEF4D6;
+  --rgb-sun-gold-tint: 254 244 214;
+
+  --color-sea-blue: #2B79BA;
+  --rgb-sea-blue: 43 121 186;
+  --color-sea-blue-ink: #21649C;
+  --rgb-sea-blue-ink: 33 100 156;
+  --color-sea-blue-tint: #E4F0FA;
+  --rgb-sea-blue-tint: 228 240 250;
+
+  --color-wave-sky: #4BA3D6;
+  --rgb-wave-sky: 75 163 214;
+  --color-wave-sky-tint: #EAF5FC;
+  --rgb-wave-sky-tint: 234 245 252;
+
+  --color-ink-navy: #0F2A43;
+  --rgb-ink-navy: 15 42 67;
+  --color-ink-secondary: #3A536B;
+  --rgb-ink-secondary: 58 83 107;
+  --color-ink-muted: #526A80;
+  --rgb-ink-muted: 82 106 128;
+
+  /* Brighter sunlit warm cream */
+  --color-sand: #FFFDF7;
+  --rgb-sand: 255 253 247;
+  --bg-cream-gradient: linear-gradient(180deg, #FFFFFF 0%, #FFFDF7 48%, #FAF3E3 100%);
+  --color-mist: #EEF5FB;
+  --rgb-mist: 238 245 251;
+  --color-white: #FFFFFF;
+  --color-hairline: rgba(15, 42, 67, 0.10);
+
+  --color-pine: #176846;
+  --rgb-pine: 23 104 70;
+  --color-pine-tint: #E7F4EE;
+  --rgb-pine-tint: 231 244 238;
+}

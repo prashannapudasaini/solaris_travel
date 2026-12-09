@@ -1,0 +1,35 @@
+export const OFFERS = [
+  {
+    id: 'autumn-mediterranean',
+    badge: 'Early autumn departures',
+    title: 'Save 15% on September and October coastal tours',
+    description:
+      'Book any 7-day or longer Amalfi, Cyclades, or Dalmatian Coast tour for warm sea swims and quieter coastal paths.',
+    endsDate: '2027-02-28',
+    endsLabel: 'Ends 28 Feb 2027',
+    code: 'AUTUMN15',
+    discountText: '15% off per person',
+    image: '/images/tour-amalfi-capri.webp',
+    alt: 'Coastal walkers enjoying warm morning light along the Amalfi sea cliffs',
+    placeholderColor: '#5A6E7A',
+    useWaveMask: true,
+    targetRegion: 'Italy',
+  },
+  {
+    id: 'private-group-credit',
+    badge: 'Private groups of 6+',
+    title: 'Receive $250 trip credit per group on custom departures',
+    creditUsd: 250,
+    description:
+      'Book six or more places on one guided tour or private boat charter and apply your group credit toward airport transfers or e-bikes.',
+    endsDate: '2027-03-31',
+    endsLabel: 'Ends 31 Mar 2027',
+    code: 'GROUP250',
+    discountText: '$250 group credit',
+    image: '/images/tour-cyclades-sailing.webp',
+    alt: 'Traditional timber boat anchored in a sheltered Greek island cove',
+    placeholderColor: '#3B657D',
+    useWaveMask: false,
+    targetRegion: 'Greece',
+  },
+];
