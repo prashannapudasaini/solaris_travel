@@ -18,68 +18,31 @@ export const SITE = {
     headlineLines: ['Guided tours and', 'holiday packages led', 'by local guides'],
     subline:
       'Small-group walking holidays, island boat tours, and custom trips across Europe, Japan, Morocco, and Patagonia with 30-day free cancellation.',
-    image: '/images/hero-coastal.webp',
+    image: '/images/hero-nature.webp',
     imageAlt:
-      'Wooden boat on a calm emerald alpine lake facing forested slopes and limestone mountain peaks',
-    placeholderColor: '#2B585B',
+      'Sunlit alpine evergreen forest and green mountain valley opening toward distant peaks in clear morning light',
+    placeholderColor: '#27423B',
+    polaroids: [
+      {
+        id: 'polaroid-amalfi',
+        image: '/images/tour-amalfi-capri.webp',
+        alt: 'Walkers on a sunny stone footpath bordered by olive trees above Amalfi sea cliffs',
+        caption: 'Amalfi Coast, Italy',
+        meta: '8 days · Coastal walk',
+        placeholderColor: '#315C78',
+        to: '/tours/amalfi-coast-walking',
+      },
+      {
+        id: 'polaroid-cyclades',
+        image: '/images/tour-cyclades-sailing.webp',
+        alt: 'Traditional wooden motor-sailer anchored in clear turquoise water off a Greek island village',
+        caption: 'Cyclades, Greece',
+        meta: '7 days · Island sail',
+        placeholderColor: '#2B7599',
+        to: '/tours/cyclades-island-sailing',
+      },
+    ],
   },
-  heroSlides: [
-    {
-      id: 'slide-dolomites',
-      kicker: 'Sunlit routes, well paced',
-      headlineLines: ['Guided tours and', 'holiday packages led', 'by local guides'],
-      subline:
-        'Small-group walking holidays, island boat tours, and custom trips across Europe, Japan, Morocco, and Patagonia with 30-day free cancellation.',
-      image: '/images/hero-coastal.webp',
-      imageAlt:
-        'Wooden boat on a calm emerald alpine lake facing forested slopes and limestone mountain peaks',
-      placeholderColor: '#2B585B',
-    },
-    {
-      id: 'slide-amalfi',
-      kicker: 'Campania and Capri, Italy',
-      headlineLines: ['Coastal cliff paths', 'above turquoise', 'Mediterranean bays'],
-      subline:
-        'Walk historic stone footpaths from Sorrento to Positano and Ravello with daily bag transfers and family coastal inns.',
-      image: '/images/tour-amalfi-capri.webp',
-      imageAlt:
-        'Walkers on a sunny stone footpath bordered by olive trees above Amalfi sea cliffs',
-      placeholderColor: '#315C78',
-    },
-    {
-      id: 'slide-cyclades',
-      kicker: 'Cyclades Islands, Greece',
-      headlineLines: ['Small-ship sailing', 'into sheltered', 'Aegean coves'],
-      subline:
-        'Unpack once aboard a 16-berth timber gullet cruising between Paros, Koufonisia, and Santorini caldera cliffs.',
-      image: '/images/tour-cyclades-sailing.webp',
-      imageAlt:
-        'Traditional wooden motor-sailer anchored in clear turquoise water off a Greek island village',
-      placeholderColor: '#2B7599',
-    },
-    {
-      id: 'slide-alps',
-      kicker: 'Valais and Engadin, Switzerland',
-      headlineLines: ['Car-free alpine rail', 'passes and sunlit', 'meadow trails'],
-      subline:
-        'Board panoramic Glacier Express carriages and step straight onto gentle lakeside walks built for every generation.',
-      image: '/images/tour-swiss-alps.webp',
-      imageAlt:
-        'Red Swiss alpine train crossing a tall stone arch viaduct above pine forests and peaks',
-      placeholderColor: '#3F5C73',
-    },
-    {
-      id: 'slide-patagonia',
-      kicker: 'Torres del Paine, Patagonia',
-      headlineLines: ['Guided mountain', 'expeditions beneath', 'granite spires'],
-      subline:
-        'Trek the full W-circuit lodge-to-lodge with certified local mountain guides and pre-booked refugios.',
-      image: '/images/tour-patagonia.webp',
-      imageAlt:
-        'Hikers trekking above a turquoise glacial lake toward the granite towers of Patagonia',
-      placeholderColor: '#455E73',
-    },
-  ],
   trustStats: [
     {
       id: 'travellers',
